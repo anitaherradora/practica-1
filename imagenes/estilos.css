@@ -1,0 +1,17 @@
+.contenedor-imagenes {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  } 
+               .carta {
+    text-align: center;
+    color: white;
+  }
+            .contenedor-imagenes img { 
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+  }
